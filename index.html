@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery bill </title>
+</head>
+<style>
+    body{
+        background-color: black;
+    }
+    h1{
+        color: blue;
+        text-align: center;
+        
+    } 
+</style>
+<body>
+
+<h1>My Store</h1>
+
+
+
+
+
+
+
+    <script>
+
+let item = prompt('Enter item name (rice or meat):').toLowerCase();
+let quantity = parseFloat(prompt('Enter quantity in kg'));
+
+let price = {
+  rice: 100,
+  meat: 1200
+};
+
+if (price[item] !== undefined) {
+    let unitPrice = price[item];
+    let totalPrice = unitPrice * quantity;
+    
+    console.log('=====GROCERY=====');
+    
+    console.log('Item:', item);
+    console.log('Quantity:', quantity + ' kg');
+    console.log('Unit Price: Rs.', unitPrice);
+    console.log('Total Price: Rs.', totalPrice);
+    console.log('================================');
+    
+} else {
+    console.log('Item not available');
+}
+    </script>
+</body>
+</html>
